@@ -1,3 +1,9 @@
+# Lead on Level has moved
+
+This repo now only redirects. The assessment lives in `mreevesdecker/training` at https://training.systemandsoul.com/lead-on-level/ (CEO edition: `/lead-on-level/ceo.html`).
+
+---
+
 # Lead on Level · System & Soul
 
 An interactive version of the Lead on Level leadership assessment, with System & Soul branding and an instant results report.
